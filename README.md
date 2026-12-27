@@ -7,7 +7,7 @@
 点击 **Code → Download ZIP**，完整解压后，双击根目录的 `index.html` 即可离线使用。
 
 
-###首页
+### 首页
 ![首页按时间展示九个模型家族的版本演进](screenshots/home.png)
 
 ### 技术路线
