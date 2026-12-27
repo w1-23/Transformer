@@ -4,7 +4,8 @@
 
 ## 使用方法
 
-点击 **Code → Download ZIP**，完整解压后，双击根目录的 `index.html` 即可离线使用。
+1.在线访问https://w1-23.github.io/Transformer-Atlas/
+2.点击 **Code → Download ZIP**，完整解压后，双击根目录的 `index.html` 即可离线使用。
 
 
 ### 首页
