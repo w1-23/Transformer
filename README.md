@@ -22,7 +22,9 @@
 
 ### 交互动画
 
-![展开 Transformer 输出投影，查看各注意力头的贡献与权重矩阵](screenshots/animation.png)
+[试算一次注意力读出](https://w1-23.github.io/Transformer-Atlas/#node/ced/part-o)。点选输出的第二格，可以看到权重和哪一列相乘，以及每一项如何累加。
+
+![全局读出的张量形状、矩阵乘法和逐项求和](screenshots/animation.png)
 
 ### 论文原文阅读
 
