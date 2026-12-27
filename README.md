@@ -24,7 +24,7 @@
 
 ### 论文原文阅读
 
-![左侧阅读 Attention Is All You Need 原文，右侧对照 Transformer 架构](screenshots/paper.png)
+![左侧阅读 GPT-1 预训练和微调公式，右侧对照因果注意力与输出投影](screenshots/paper.png)
 
 ## 许可
 
